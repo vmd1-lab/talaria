@@ -8,7 +8,7 @@ A read-only Debian 13 image for the six 1 GB OCI edge nodes of the `vmd1` k3s cl
 updates with health gates, host firewall, roles). 0.3.0 is not yet promoted to `stable-amd64`, which still carries
 the 2026-10-29 release. Only amd64 is built: no node uses arm64 and the image has never been booted on arm64 hardware.
 `apiRoles` is `enforce` fleet-wide (set through the cluster's `EdgeNodeConfig` objects).
-`docs/testing.md` is the original test log from the first arm64 VM session; see the note at its top for what has
+`wiki:docs/testing.md` is the original test log from the first arm64 VM session; see the note at its top for what has
 changed since.
 
 The plan, decisions and roadmap live in the homelab repo: `docs/edge-node-image.md` and `docs/edge-node-roadmap.md`.
@@ -28,7 +28,7 @@ The plan, decisions and roadmap live in the homelab repo: `docs/edge-node-image.
 | `scripts/` | Local build (Docker), VM runners (QEMU on the Mac, KVM on a remote host), release and SBOM scripts, image checks. |
 | `tests/` | VM tests (arm64 and x86): boot, update, damaged slot, join, tailscale, oomd, hardening, full x86 run. |
 | `.github/workflows/` | `ci.yml` (tests, shellcheck), `release.yml` (tag `vX.Y.Z`, builds and signs to the candidate channel), `promote.yml` (candidate to stable). |
-| `docs/testing.md` | The test log, with what has been verified, where, and what had not been when it was written. |
+| `wiki:docs/testing.md` | The test log, with what has been verified, where, and what had not been when it was written. |
 
 ## Releases
 
